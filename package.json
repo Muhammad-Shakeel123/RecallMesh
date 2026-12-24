@@ -1,0 +1,11 @@
+{
+  "name": "recallmesh",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/coordinator",
+    "apps/manufacturer",
+    "apps/distributor",
+    "apps/retailer"
+  ]
+}
