@@ -73,6 +73,16 @@ The recorded project direction includes:
 
 Implementation details must not be invented where the approved design is incomplete.
 
+Package management and dependency policy:
+
+- Package manager: npm.
+- Workspace management: npm Workspaces.
+- Minimum Node.js version: >=22, aligned with the upstream skill requirement.
+- Dependency versions must be deliberately selected and reproducible.
+- Generate package-lock.json when the first actual dependency is added.
+- Commit the lockfile to Git to preserve reproducible installations.
+- Avoid unnecessary dependencies and premature installations.
+
 ## 6. Human control and safety boundaries
 
 The project must not:
