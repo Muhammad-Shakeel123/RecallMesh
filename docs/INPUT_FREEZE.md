@@ -114,12 +114,12 @@ Prerequisite 5 did not authorize live deployment.
 The following remain limitations, not silently satisfied requirements:
 
 - Independent test fixture provenance and independent expected-result validation.
-- Deployed browser security enforcement and hosting headers.
+- Deployed browser-security enforcement, and re-verification of hosting headers after the 2026-12-29 deployment. Static checks observed configured CSP headers on 2026-12-28, but do not establish browser enforcement or the current deployment's response headers.
 - Live partner integration and model access.
 - Full public HTTPS/Stage 1 conformance, including DNS/hosting configuration and browser-level verification.
 - First-party RecallMesh contributions are covered by the root Apache-2.0 `LICENSE`; copied runtime components retain their applicable Apache-2.0 licenses, nsdeploy attribution, and other third-party notices and obligations.
 
-The Manufacturer, Distributor, and Retailer portal sites are deployed over HTTPS: [Manufacturer](https://recallmesh-manufacturer.pages.dev/), [Distributor](https://recallmesh-distributor.pages.dev/), and [Retailer](https://recallmesh-retailer.pages.dev/). Full public HTTPS/Stage 1 conformance and deployed browser-security enforcement remain NOT VERIFIED.
+The Manufacturer, Distributor, and Retailer portal sites are deployed over HTTPS: [Manufacturer](https://recallmesh-manufacturer.pages.dev/), [Distributor](https://recallmesh-distributor.pages.dev/), and [Retailer](https://recallmesh-retailer.pages.dev/). The 2026-12-29 deployment verification reported commit `9e55906623b99d420b602491a7cdc1480a96fccd`, successful HTTPS responses, and all 40 runtime assets in each portal matching that published source. This confirms artifact parity for that check, not deployed browser-security enforcement, post-deployment CSP-header behavior, or full public HTTPS/Stage 1 conformance; those remain NOT VERIFIED.
 
 ## 9. Repository separation
 

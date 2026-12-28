@@ -97,19 +97,19 @@ The proposed normalized envelope is:
 
     "productFamily": null,
 
-    "itemNumbers": \[],
+    "itemNumbers": [],
 
-    "lotIdentifiers": \[],
+    "lotIdentifiers": [],
 
-    "shipmentReferences": \[]
+    "shipmentReferences": []
 
   },
 
-  "relationships": \[],
+  "relationships": [],
 
-  "quantities": \[],
+  "quantities": [],
 
-  "limitations": \[],
+  "limitations": [],
 
   "originalRecord": {}
 

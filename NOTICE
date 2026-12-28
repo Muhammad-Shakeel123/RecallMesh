@@ -1,0 +1,12 @@
+RecallMesh
+Copyright 2026 Muhammad Shakeel
+
+This notice applies to first-party RecallMesh contributions in this repository.
+Those contributions are licensed under the Apache License, Version 2.0; see
+LICENSE.
+
+Third-party components, including copied browser runtime files, remain subject
+to their applicable licenses and notices. Preserve the existing Apache-2.0,
+nsdeploy attribution, and other third-party notices when redistributing those
+components. See the applicable runtime LICENSE.txt, README.md, and
+THIRD_PARTY_NOTICES.txt files.
