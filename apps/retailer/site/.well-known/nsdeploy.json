@@ -1,0 +1,18 @@
+{
+  "imports": [],
+  "protocol": "nsdeploy-link/v1",
+  "link_updates": {
+    "mode": "browser-local"
+  },
+  "exports": [
+    {
+      "url": "retailer",
+      "front_man": "retailer_assistant",
+      "aliases": [
+        "retailer",
+        "retailer_assistant"
+      ],
+      "network": "retailer"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "imports": [],
+  "protocol": "nsdeploy-link/v1",
+  "link_updates": {
+    "mode": "browser-local"
+  },
+  "exports": [
+    {
+      "url": "manufacturer",
+      "front_man": "manufacturer_assistant",
+      "aliases": [
+        "manufacturer",
+        "manufacturer_assistant"
+      ],
+      "network": "manufacturer"
+    }
+  ]
+}

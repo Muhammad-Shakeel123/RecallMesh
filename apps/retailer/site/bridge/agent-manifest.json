@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "retailer"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

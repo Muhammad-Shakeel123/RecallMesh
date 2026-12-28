@@ -20,14 +20,13 @@ Never invent item-to-lot mappings.
 
 ## 2. Approved website architecture
 
-Four independent websites:
+Three independent partner websites represent separate organizational boundaries:
 
-1. RecallMesh Coordinator
-2. DemoWorks Manufacturing
-3. Northstar Demo Distribution
-4. Maple Demo Retail
+1. DemoWorks Manufacturing
+2. Northstar Demo Distribution
+3. Maple Demo Retail
 
-The websites represent separate organizational boundaries.
+The Coordinator is a local/backend orchestration package and CLI. It is not a fourth website.
 
 ## 3. Agent inventory
 
@@ -50,7 +49,7 @@ Official Agentic Web tooling:
 - Commit: 0cd82ff6903be79df42efbabe1b42741f71594b
 
 Reference repository:
-`[local profile path redacted]`
+The local upstream checkout, outside this repository.
 
 The official bundled browser runtime must remain unchanged.
 Apache 2.0 license notices must be preserved.
@@ -117,25 +116,25 @@ The following remain limitations, not silently satisfied requirements:
 - Independent test fixture provenance and independent expected-result validation.
 - Deployed browser security enforcement and hosting headers.
 - Live partner integration and model access.
-- Hosting, DNS, HTTPS, and browser-level verification.
-- Root Apache license distribution clarification.
+- Full public HTTPS/Stage 1 conformance, including DNS/hosting configuration and browser-level verification.
+- First-party RecallMesh contributions are covered by the root Apache-2.0 `LICENSE`; copied runtime components retain their applicable Apache-2.0 licenses, nsdeploy attribution, and other third-party notices and obligations.
 
-No live deployment has occurred.
+The Manufacturer, Distributor, and Retailer portal sites are deployed over HTTPS: [Manufacturer](https://recallmesh-manufacturer.pages.dev/), [Distributor](https://recallmesh-distributor.pages.dev/), and [Retailer](https://recallmesh-retailer.pages.dev/). Full public HTTPS/Stage 1 conformance and deployed browser-security enforcement remain NOT VERIFIED.
 
 ## 9. Repository separation
 
 RecallMesh workspace:
-`[local profile path redacted]`
+The local RecallMesh checkout.
 
 Official upstream reference:
-`[local profile path redacted]`
+The local upstream checkout, outside this repository.
 
 Temporary audit snapshot:
-`[local profile path redacted]`
+The temporary audit snapshot, outside this repository.
 
 The temporary snapshot is audit material, not the permanent application workspace.
 
-The upstream repository must not be reset, cleaned, or modified to resolve its previously observed index anomaly.
+The upstream checkout is an external reference and must not be reset, cleaned, or modified as part of this project.
 
 ## 10. Freeze rules
 
@@ -149,7 +148,7 @@ The upstream repository must not be reset, cleaned, or modified to resolve its p
 
 ## 11. Stage 1 exit criteria
 
-Stage 1 can close only after the approved inputs, pending decisions, source baselines, and acceptance boundaries have been reviewed and confirmed.
+The freeze-inputs phase recorded at the top of this document remains CLOSED / APPROVED. Separately, local scripted Stage 1 conformance is documented as PASS for 3/3 partner portals in `docs/STAGE1_CONFORMANCE_EVIDENCE.md`. Public HTTPS conformance remains NOT VERIFIED.
 
 This document records the current known baseline. It does not independently approve unresolved Phase 1 decisions.
 
@@ -278,19 +277,19 @@ Each requirement needs appropriate implementation and verification evidence befo
 
 ## 18. Current implementation roadmap — controlling status
 
-The current approved implementation roadmap consists of nine stages:
+The current implementation roadmap consists of nine stages:
 
 1. Freeze inputs.
 2. Monorepo foundation.
 3. Partner websites.
-4. Coordinator.
+4. Coordinator local/backend orchestration package and CLI.
 5. Deterministic engines.
 6. Integrate five agents.
 7. Full testing.
-8. Deploy four sites.
+8. Deploy the three partner websites.
 9. Final submission readiness review.
 
-Stage 1 is currently IN PROGRESS. Its closure requires review and explicit user approval. The historical 97-step plan does not replace this current roadmap.
+Local scripted Stage 1 conformance is documented as PASS for 3/3 portals. The three partner websites are deployed over HTTPS; full public HTTPS/Stage 1 conformance remains NOT VERIFIED. This status does not reopen the closed freeze-inputs phase or alter historical approvals.
 
 ## 19. Original Master Plan — testing and submission intent
 

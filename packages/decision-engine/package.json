@@ -1,0 +1,11 @@
+{
+  "name": "@recallmesh/decision-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic, human-reviewed recall evidence decision support",
+  "dependencies": {
+    "@recallmesh/partner-evidence": "0.1.0"
+  },
+  "exports": "./src/index.js"
+}

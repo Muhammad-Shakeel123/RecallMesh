@@ -1,0 +1,82 @@
+{
+    "brand":  "RecallMesh Retailer Assistant",
+    "networks":  [
+                     {
+                         "hocon":  "./retailer.network.json",
+                         "name":  "retailer",
+                         "front_man":  "retailer_assistant",
+                         "description":  "Search retailer inventory demonstration records with explicit synthetic-data limitations.",
+                         "sample_queries":  [
+                                                "Search inventory records for a lot.",
+                                                "What quantities appear in the demonstration inventory?",
+                                                "Are these verified real-world stock quantities?"
+                                            ],
+                         "tags":  [
+                                      "agentified-website",
+                                      "read-only-evidence"
+                                  ]
+                     }
+                 ],
+    "llm_router":  {
+                       "base_url":  "https://api.otari.ai/api/v1",
+                       "mock":  false,
+                       "byok_router":  "https://api.otari.ai/api/v1"
+                   },
+    "allowed_peers":  [
+
+                      ],
+    "peer_policy":  {
+                        "deny_origins":  [
+
+                                         ],
+                        "note":  "No cross-site delegation. Local read-only evidence tools only.",
+                        "mode":  "closed"
+                    },
+    "agent_mcp":  {
+                      "protocol":  "nsdeploy-agent-mcp/v1",
+                      "front_man":  "retailer_assistant",
+                      "reason":  "Static bundle; no public MCP facade is provided.",
+                      "network":  "retailer",
+                      "available":  false
+                  },
+    "theme":  {
+                  "primary":  "#2563eb"
+              },
+    "linking":  {
+                    "imports":  [
+
+                                ],
+                    "protocol":  "nsdeploy-link/v1",
+                    "link_updates":  {
+                                         "mode":  "browser-local"
+                                     },
+                    "exports":  [
+                                    {
+                                        "url":  "retailer",
+                                        "front_man":  "retailer_assistant",
+                                        "aliases":  [
+                                                        "retailer",
+                                                        "retailer_assistant"
+                                                    ],
+                                        "network":  "retailer"
+                                    }
+                                ]
+                },
+    "deployment":  {
+                       "public_mcp_facade":  false,
+                       "browser_mock":  false,
+                       "self_contained_runtime":  true,
+                       "direct_mcp_requires_cors":  true,
+                       "direct_byok":  true,
+                       "mode":  "static"
+                   },
+    "actions":  {
+                    "module":  "./evidence-actions.js",
+                    "version":  1,
+                    "bridge":  "./bridge/action-bridge.html",
+                    "agentTools":  [
+                                       "search_recall_evidence",
+                                       "get_recall_evidence"
+                                   ]
+                }
+}

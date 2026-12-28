@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "front_man": "manufacturer_assistant",
+  "reason": "Static bundle; no public MCP facade is provided.",
+  "network": "manufacturer",
+  "available": false
+}

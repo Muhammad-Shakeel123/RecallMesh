@@ -1,0 +1,20 @@
+{
+  "status": "received",
+  "complete": true,
+  "records": [
+    {
+      "contractVersion": "1.0",
+      "evidenceId": "DEMO-D-001",
+      "organization": "Synthetic Distributor One",
+      "organizationRole": "Distributor",
+      "recordType": "synthetic_distribution_movement",
+      "provenance": "SYNTHETIC_DEMO_DATA",
+      "synthetic": true,
+      "identifiers": { "productFamily": "Demo Widget", "itemNumbers": [], "lotIdentifiers": [], "shipmentReferences": [] },
+      "relationships": [],
+      "quantities": [],
+      "limitations": ["Synthetic demonstration record; no real shipment or lot association is asserted."],
+      "originalRecord": { "recordId": "DEMO-D-001", "demoOnly": true }
+    }
+  ]
+}

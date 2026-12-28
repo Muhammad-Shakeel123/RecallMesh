@@ -1,0 +1,34 @@
+{
+  "status": "received",
+  "complete": false,
+  "records": [
+    {
+      "contractVersion": "1.0",
+      "evidenceId": "DEMO-R-001",
+      "organization": "Synthetic Retailer One",
+      "organizationRole": "Retailer",
+      "recordType": "synthetic_retail_inventory",
+      "provenance": "SYNTHETIC_DEMO_DATA",
+      "synthetic": true,
+      "identifiers": { "productFamily": "Demo Widget", "itemNumbers": [], "lotIdentifiers": [], "shipmentReferences": [] },
+      "relationships": [],
+      "quantities": [],
+      "limitations": ["Synthetic demonstration record; no real inventory or lot association is asserted."],
+      "originalRecord": { "recordId": "DEMO-R-001", "demoOnly": true }
+    },
+    {
+      "contractVersion": "1.0",
+      "evidenceId": "DEMO-CROSS-01",
+      "organization": "Synthetic Retailer One",
+      "organizationRole": "Retailer",
+      "recordType": "synthetic_retail_inventory",
+      "provenance": "SYNTHETIC_DEMO_DATA",
+      "synthetic": true,
+      "identifiers": { "productFamily": "Demo Widget", "itemNumbers": [], "lotIdentifiers": [], "shipmentReferences": [] },
+      "relationships": [],
+      "quantities": [],
+      "limitations": ["Synthetic identifier collision example; no relationship to another record is asserted."],
+      "originalRecord": { "recordId": "DEMO-CROSS-01", "demoOnly": true }
+    }
+  ]
+}

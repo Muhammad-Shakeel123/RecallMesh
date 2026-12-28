@@ -1,0 +1,20 @@
+{
+  "role": "Distributor",
+  "organization": "Synthetic Distributor Test Entity",
+  "records": [
+    {
+      "recordId": "FIX-DIST-001",
+      "recordType": "synthetic_distribution_movement",
+      "provenance": "SYNTHETIC_DEMO_DATA",
+      "synthetic": true,
+      "summary": "Independently authored synthetic shipment fixture. No real shipment is represented.",
+      "productFamily": "SYNTHETIC-PRODUCT-A",
+      "lotIdentifier": "SYN-LOT-001",
+      "shipmentReference": "SYN-SHIP-001",
+      "movementStatus": "SYNTHETIC_EXAMPLE_ONLY",
+      "quantity": 120,
+      "quantityUnit": "units",
+      "quantityState": "SHIPPED"
+    }
+  ]
+}

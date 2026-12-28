@@ -2,6 +2,10 @@
   "name": "recallmesh",
   "version": "0.1.0",
   "private": true,
+  "scripts": {
+    "test": "node --test apps/coordinator/tests packages/partner-evidence/tests packages/decision-engine/tests apps/manufacturer/site/tests apps/distributor/site/tests apps/retailer/site/tests",
+    "test:browser": "node --test tests/browser"
+  },
   "engines": {
     "node": ">=22"
   },
@@ -9,6 +13,11 @@
     "apps/coordinator",
     "apps/manufacturer",
     "apps/distributor",
-    "apps/retailer"
-  ]
+    "apps/retailer",
+    "packages/partner-evidence",
+    "packages/decision-engine"
+  ],
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
 }

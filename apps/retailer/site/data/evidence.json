@@ -1,0 +1,36 @@
+{
+    "classification":  "SYNTHETIC_DEMO_DATA",
+    "schemaVersion":  1,
+    "records":  [
+                    {
+                        "recordId":  "SYN-RET-001",
+                        "summary":  "Entire retailer record, shipment link, lot association and quantities are invented demonstration data; not verified commercial records.",
+                        "quantitySold":  30,
+                        "lotReferenceStatus":  "SYNTHETIC_UNVERIFIED_ASSOCIATION",
+                        "lotIdentifier":  "C1022",
+                        "quantityHeld":  90,
+                        "synthetic":  true,
+                        "shipmentReference":  "SYN-SHIP-001",
+                        "quantityUnit":  "units",
+                        "provenance":  "SYNTHETIC_DEMO_DATA",
+                        "recordType":  "retail_inventory_demo",
+                        "quantityReceived":  120
+                    },
+                    {
+                        "recordId":  "SYN-RET-002",
+                        "summary":  "Entire retailer record, shipment link, lot association and quantities are invented demonstration data; not verified commercial records.",
+                        "quantitySold":  20,
+                        "lotReferenceStatus":  "SYNTHETIC_UNVERIFIED_ASSOCIATION",
+                        "lotIdentifier":  "A1023",
+                        "quantityHeld":  55,
+                        "synthetic":  true,
+                        "shipmentReference":  "SYN-SHIP-002",
+                        "quantityUnit":  "units",
+                        "provenance":  "SYNTHETIC_DEMO_DATA",
+                        "recordType":  "retail_inventory_demo",
+                        "quantityReceived":  75
+                    }
+                ],
+    "role":  "Retailer",
+    "organization":  "Maple Demo Retail"
+}

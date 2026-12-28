@@ -1,5 +1,14 @@
 {
   "name": "@recallmesh/coordinator",
   "version": "0.1.0",
-  "private": true
+  "private": true,
+  "dependencies": {
+    "@recallmesh/partner-evidence": "0.1.0",
+    "@recallmesh/decision-engine": "0.1.0"
+  },
+  "type": "module",
+  "scripts": {
+    "collect": "node ./src/collection-cli.js"
+  },
+  "exports": "./src/index.js"
 }

@@ -1,0 +1,20 @@
+{
+  "role": "Retailer",
+  "organization": "Synthetic Retailer Test Entity",
+  "records": [
+    {
+      "recordId": "FIX-RET-001",
+      "recordType": "synthetic_retail_inventory",
+      "provenance": "SYNTHETIC_DEMO_DATA",
+      "synthetic": true,
+      "summary": "Independently authored synthetic retailer fixture. No real inventory is represented.",
+      "lotIdentifier": "SYN-LOT-001",
+      "shipmentReference": "SYN-SHIP-001",
+      "lotReferenceStatus": "SYNTHETIC_UNVERIFIED_ASSOCIATION",
+      "quantityReceived": 120,
+      "quantitySold": 35,
+      "quantityHeld": 85,
+      "quantityUnit": "units"
+    }
+  ]
+}

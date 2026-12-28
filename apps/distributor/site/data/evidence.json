@@ -1,0 +1,38 @@
+{
+    "classification":  "SYNTHETIC_DEMO_DATA",
+    "schemaVersion":  1,
+    "records":  [
+                    {
+                        "lotIdentifier":  "C1022",
+                        "provenance":  "SYNTHETIC_DEMO_DATA",
+                        "productFamily":  "Guidecraft Kitchen Helper Towers — recall family",
+                        "quantityState":  "SHIPPED",
+                        "destination":  "Synthetic Demo Retail Location A",
+                        "recordType":  "demonstration_shipment",
+                        "movementStatus":  "SYNTHETIC_EXAMPLE_ONLY",
+                        "quantity":  120,
+                        "shipmentReference":  "SYN-SHIP-001",
+                        "summary":  "Invented demonstration shipment. Lot reference, destination and quantity are not verified real-world records.",
+                        "synthetic":  true,
+                        "recordId":  "SYN-DIST-001",
+                        "quantityUnit":  "units"
+                    },
+                    {
+                        "lotIdentifier":  "A1023",
+                        "provenance":  "SYNTHETIC_DEMO_DATA",
+                        "productFamily":  "Guidecraft Kitchen Helper Towers — recall family",
+                        "quantityState":  "SHIPPED",
+                        "destination":  "Synthetic Demo Retail Location B",
+                        "recordType":  "demonstration_shipment",
+                        "movementStatus":  "SYNTHETIC_EXAMPLE_ONLY",
+                        "quantity":  75,
+                        "shipmentReference":  "SYN-SHIP-002",
+                        "summary":  "Invented demonstration shipment. No actual distributor, consignee or shipment is represented.",
+                        "synthetic":  true,
+                        "recordId":  "SYN-DIST-002",
+                        "quantityUnit":  "units"
+                    }
+                ],
+    "role":  "Distributor",
+    "organization":  "Northstar Demo Distribution"
+}

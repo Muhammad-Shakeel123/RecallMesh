@@ -1,0 +1,22 @@
+{
+  "role": "Manufacturer",
+  "organization": "Synthetic Manufacturer Test Entity",
+  "records": [
+    {
+      "recordId": "FIX-MFG-001",
+      "recordType": "synthetic_manufacturer_recall_example",
+      "provenance": "SYNTHETIC_DEMO_DATA",
+      "synthetic": true,
+      "sourceDate": null,
+      "sourceReference": null,
+      "summary": "Independently authored synthetic manufacturer fixture. Not a real recall notice.",
+      "productFamily": "SYNTHETIC-PRODUCT-A",
+      "itemNumbers": ["SYN-ITEM-001", "SYN-ITEM-002"],
+      "lotNumbers": ["SYN-LOT-001"],
+      "itemLotMapping": "NOT_PUBLISHED_BY_CPSC",
+      "itemNumberMapping": null,
+      "recallQuantity": null,
+      "productionQuantities": "UNKNOWN"
+    }
+  ]
+}

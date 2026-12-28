@@ -1,0 +1,82 @@
+{
+    "brand":  "RecallMesh Distributor Assistant",
+    "networks":  [
+                     {
+                         "hocon":  "./distributor.network.json",
+                         "name":  "distributor",
+                         "front_man":  "distributor_assistant",
+                         "description":  "Search distributor shipment demonstration records while preserving their synthetic-data classification.",
+                         "sample_queries":  [
+                                                "Search shipment records for a lot.",
+                                                "Which demonstration destinations appear in the records?",
+                                                "Are these shipment records verified commercial evidence?"
+                                            ],
+                         "tags":  [
+                                      "agentified-website",
+                                      "read-only-evidence"
+                                  ]
+                     }
+                 ],
+    "llm_router":  {
+                       "base_url":  "https://api.otari.ai/api/v1",
+                       "mock":  false,
+                       "byok_router":  "https://api.otari.ai/api/v1"
+                   },
+    "allowed_peers":  [
+
+                      ],
+    "peer_policy":  {
+                        "deny_origins":  [
+
+                                         ],
+                        "note":  "No cross-site delegation. Local read-only evidence tools only.",
+                        "mode":  "closed"
+                    },
+    "agent_mcp":  {
+                      "protocol":  "nsdeploy-agent-mcp/v1",
+                      "front_man":  "distributor_assistant",
+                      "reason":  "Static bundle; no public MCP facade is provided.",
+                      "network":  "distributor",
+                      "available":  false
+                  },
+    "theme":  {
+                  "primary":  "#2563eb"
+              },
+    "linking":  {
+                    "imports":  [
+
+                                ],
+                    "protocol":  "nsdeploy-link/v1",
+                    "link_updates":  {
+                                         "mode":  "browser-local"
+                                     },
+                    "exports":  [
+                                    {
+                                        "url":  "distributor",
+                                        "front_man":  "distributor_assistant",
+                                        "aliases":  [
+                                                        "distributor",
+                                                        "distributor_assistant"
+                                                    ],
+                                        "network":  "distributor"
+                                    }
+                                ]
+                },
+    "deployment":  {
+                       "public_mcp_facade":  false,
+                       "browser_mock":  false,
+                       "self_contained_runtime":  true,
+                       "direct_mcp_requires_cors":  true,
+                       "direct_byok":  true,
+                       "mode":  "static"
+                   },
+    "actions":  {
+                    "module":  "./evidence-actions.js",
+                    "version":  1,
+                    "bridge":  "./bridge/action-bridge.html",
+                    "agentTools":  [
+                                       "search_recall_evidence",
+                                       "get_recall_evidence"
+                                   ]
+                }
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="RecallMesh read-only partner evidence portal">
+  <title>RecallMesh Partner Evidence</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./site.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <p class="eyebrow">RECALLMESH &middot; PARTNER NETWORK</p>
+    <h1 id="organization">Partner Evidence Portal</h1>
+    <p>Read-only evidence for recall investigation and reconciliation.</p>
+    <span class="read-only">READ-ONLY</span>
+  </header>
+
+  <main>
+    <section class="notice">
+      <strong>Evidence integrity</strong>
+      <p>Public primary-source facts and synthetic demonstration records
+      are kept separate. Synthetic data is not actual company activity.</p>
+    </section>
+
+    <section class="summary">
+      <div><span>Evidence records</span><strong id="record-count">&mdash;</strong></div>
+      <div><span>Dataset classification</span><strong id="dataset-class">&mdash;</strong></div>
+    </section>
+
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+  <h2 id="assistant-heading">Ask the Retailer Evidence Assistant</h2>
+  <p>Search synthetic inventory and sales demonstration records with clear source provenance.</p>
+  <p class="assistant-note">This assistant is read-only. Messages and page data are sent to the LLM provider configured in settings. Do not submit confidential information or credentials. All records shown here are synthetic demonstration data.</p>
+  <p id="assistant-status" role="status">Connecting assistant...</p>
+  <div id="agent-app">
+    <div data-ns-slot="header"></div>
+    <div class="assistant-panels">
+      <div data-ns-slot="chat"></div>
+      <div data-ns-slot="agents"></div>
+    </div>
+    <div data-ns-slot="settings"></div>
+  </div>
+</section>
+<section class="records">
+      <h2>Evidence register</h2>
+      <input id="search" type="search" placeholder="Search evidence..." aria-label="Search evidence">
+      <p id="status" role="status">Loading evidence...</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Record ID</th><th>Type</th><th>Provenance</th><th>Summary</th></tr>
+          </thead>
+          <tbody id="records"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="limits">
+      <h2>Scope and limitations</h2>
+      <ul>
+        <li>This portal displays evidence only; it does not modify inventory or shipments.</li>
+        <li>Unknown values remain unknown. Missing item-to-lot mappings are not inferred.</li>
+        <li>Synthetic records are never represented as actual company records.</li>
+      </ul>
+    </section>
+  
+</main>
+
+  <footer>RecallMesh &middot; Evidence before action &middot; Human decision always</footer>
+</body>
+</html>

@@ -2,7 +2,7 @@
 
 
 
-Status: REQUIREMENT RECORDED - IMPLEMENTATION UNVERIFIED
+Status: LOCAL CONFIGURATION PRESENT - LOCAL WORKER-LEVEL BROWSER EVIDENCE EXISTS - DEPLOYED ENFORCEMENT UNVERIFIED
 
 
 
@@ -46,7 +46,7 @@ coded tool as grounded.
 
    execution is secure.
 
-5. Apply the requirement consistently to all four independently
+5. Apply the requirement consistently to all three independently
 
    deployed websites.
 
@@ -56,7 +56,9 @@ coded tool as grounded.
 
 
 
-Before live deployment:
+Local `_headers` configuration is present in each of the three partner site directories for `runtime/sandbox-worker.js`. Local worker-level browser evidence exists. These facts do not prove that a hosting provider applies the headers or that the deployed response enforces them.
+
+Before public release:
 
 
 
@@ -74,13 +76,13 @@ Before live deployment:
 
 
 
-The hosting provider has not yet been selected.
+The repository contains local static `_headers` rules for the three partner websites. Public hosting configuration and deployed response behavior remain unverified; confirm that the selected host interprets and serves these rules as intended.
 
 
 
-CSP response-header configuration must be implemented through the
+The host must be verified to apply the existing response-header configuration through the
 
-eventually selected hosting platform or server configuration.
+selected hosting platform or server configuration.
 
 
 
@@ -96,7 +98,7 @@ hosting headers.
 
 - This requirement is derived from upstream conformance behavior.
 
-- RecallMesh hosting-level CSP enforcement has not been verified.
+- Deployed hosting-level CSP enforcement has not been verified.
 
 - No live deployment or external security test is authorized by
 

@@ -1,0 +1,82 @@
+{
+    "brand":  "RecallMesh Manufacturer Assistant",
+    "networks":  [
+                     {
+                         "hocon":  "./manufacturer.network.json",
+                         "name":  "manufacturer",
+                         "front_man":  "manufacturer_assistant",
+                         "description":  "Search public recall notices and manufacturer production evidence with clear provenance.",
+                         "sample_queries":  [
+                                                "Which public recall records are available?",
+                                                "Search production evidence for a lot number.",
+                                                "Which recall identifiers have no published item-to-lot mapping?"
+                                            ],
+                         "tags":  [
+                                      "agentified-website",
+                                      "read-only-evidence"
+                                  ]
+                     }
+                 ],
+    "llm_router":  {
+                       "base_url":  "https://api.otari.ai/api/v1",
+                       "mock":  false,
+                       "byok_router":  "https://api.otari.ai/api/v1"
+                   },
+    "allowed_peers":  [
+
+                      ],
+    "peer_policy":  {
+                        "deny_origins":  [
+
+                                         ],
+                        "note":  "No cross-site delegation. Local read-only evidence tools only.",
+                        "mode":  "closed"
+                    },
+    "agent_mcp":  {
+                      "protocol":  "nsdeploy-agent-mcp/v1",
+                      "front_man":  "manufacturer_assistant",
+                      "reason":  "Static bundle; no public MCP facade is provided.",
+                      "network":  "manufacturer",
+                      "available":  false
+                  },
+    "theme":  {
+                  "primary":  "#2563eb"
+              },
+    "linking":  {
+                    "imports":  [
+
+                                ],
+                    "protocol":  "nsdeploy-link/v1",
+                    "link_updates":  {
+                                         "mode":  "browser-local"
+                                     },
+                    "exports":  [
+                                    {
+                                        "url":  "manufacturer",
+                                        "front_man":  "manufacturer_assistant",
+                                        "aliases":  [
+                                                        "manufacturer",
+                                                        "manufacturer_assistant"
+                                                    ],
+                                        "network":  "manufacturer"
+                                    }
+                                ]
+                },
+    "deployment":  {
+                       "public_mcp_facade":  false,
+                       "browser_mock":  false,
+                       "self_contained_runtime":  true,
+                       "direct_mcp_requires_cors":  true,
+                       "direct_byok":  true,
+                       "mode":  "static"
+                   },
+    "actions":  {
+                    "module":  "./evidence-actions.js",
+                    "version":  1,
+                    "bridge":  "./bridge/action-bridge.html",
+                    "agentTools":  [
+                                       "search_recall_evidence",
+                                       "get_recall_evidence"
+                                   ]
+                }
+}

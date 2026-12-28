@@ -1,0 +1,8 @@
+{
+    "name":  "@recallmesh/partner-evidence",
+    "version":  "0.1.0",
+    "private":  true,
+    "type":  "module",
+    "description":  "Shared Partner Evidence Contract normalization and validation",
+    "exports":  "./src/index.js"
+}

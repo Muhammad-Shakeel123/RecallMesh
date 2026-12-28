@@ -1,0 +1,90 @@
+{
+  "status": "received",
+  "complete": true,
+  "records": [
+    {
+      "contractVersion": "1.0",
+      "evidenceId": "DEMO-M-001",
+      "organization": "Synthetic Manufacturer One",
+      "organizationRole": "Manufacturer",
+      "recordType": "synthetic_manufacturer_recall_example",
+      "provenance": "SYNTHETIC_DEMO_DATA",
+      "synthetic": true,
+      "identifiers": { "productFamily": "Demo Widget", "itemNumbers": [], "lotIdentifiers": [], "shipmentReferences": [] },
+      "relationships": [],
+      "quantities": [],
+      "limitations": ["Synthetic demonstration record; no real product or lot association is asserted."],
+      "originalRecord": { "recordId": "DEMO-M-001", "demoOnly": true }
+    },
+    {
+      "contractVersion": "1.0",
+      "evidenceId": "DEMO-M-001",
+      "organization": "Synthetic Manufacturer One",
+      "organizationRole": "Manufacturer",
+      "recordType": "synthetic_manufacturer_recall_example",
+      "provenance": "SYNTHETIC_DEMO_DATA",
+      "synthetic": true,
+      "identifiers": { "productFamily": "Demo Widget", "itemNumbers": [], "lotIdentifiers": [], "shipmentReferences": [] },
+      "relationships": [],
+      "quantities": [],
+      "limitations": ["Synthetic demonstration record; no real product or lot association is asserted."],
+      "originalRecord": { "demoOnly": true, "recordId": "DEMO-M-001" }
+    },
+    {
+      "contractVersion": "1.0",
+      "evidenceId": "DEMO-M-CONFLICT-01",
+      "organization": "Synthetic Manufacturer One",
+      "organizationRole": "Manufacturer",
+      "recordType": "synthetic_manufacturer_recall_example",
+      "provenance": "SYNTHETIC_DEMO_DATA",
+      "synthetic": true,
+      "identifiers": { "productFamily": "Demo Widget", "itemNumbers": [], "lotIdentifiers": [], "shipmentReferences": [] },
+      "relationships": [],
+      "quantities": [],
+      "limitations": ["Synthetic conflicting original; no real product or lot association is asserted."],
+      "originalRecord": { "recordId": "DEMO-M-CONFLICT-01", "revision": "A" }
+    },
+    {
+      "contractVersion": "1.0",
+      "evidenceId": "DEMO-M-CONFLICT-01",
+      "organization": "Synthetic Manufacturer One",
+      "organizationRole": "Manufacturer",
+      "recordType": "synthetic_manufacturer_recall_example",
+      "provenance": "SYNTHETIC_DEMO_DATA",
+      "synthetic": true,
+      "identifiers": { "productFamily": "Demo Widget", "itemNumbers": [], "lotIdentifiers": [], "shipmentReferences": [] },
+      "relationships": [],
+      "quantities": [],
+      "limitations": ["Synthetic conflicting original; no real product or lot association is asserted."],
+      "originalRecord": { "recordId": "DEMO-M-CONFLICT-01", "revision": "B" }
+    },
+    {
+      "contractVersion": "1.0",
+      "evidenceId": null,
+      "organization": "Synthetic Manufacturer One",
+      "organizationRole": "Manufacturer",
+      "recordType": "synthetic_manufacturer_recall_example",
+      "provenance": "SYNTHETIC_DEMO_DATA",
+      "synthetic": true,
+      "identifiers": { "productFamily": "Demo Widget", "itemNumbers": [], "lotIdentifiers": [], "shipmentReferences": [] },
+      "relationships": [],
+      "quantities": [],
+      "limitations": ["Synthetic unresolved record intentionally has no evidence ID."],
+      "originalRecord": { "demoOnly": true }
+    },
+    {
+      "contractVersion": "1.0",
+      "evidenceId": "DEMO-CROSS-01",
+      "organization": "Synthetic Manufacturer One",
+      "organizationRole": "Manufacturer",
+      "recordType": "synthetic_manufacturer_recall_example",
+      "provenance": "SYNTHETIC_DEMO_DATA",
+      "synthetic": true,
+      "identifiers": { "productFamily": "Demo Widget", "itemNumbers": [], "lotIdentifiers": [], "shipmentReferences": [] },
+      "relationships": [],
+      "quantities": [],
+      "limitations": ["Synthetic identifier collision example; no relationship to another record is asserted."],
+      "originalRecord": { "recordId": "DEMO-CROSS-01", "demoOnly": true }
+    }
+  ]
+}
