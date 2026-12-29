@@ -108,6 +108,25 @@ The command prints a JSON collection report and exits with **code 2** because th
 
 Every partner evidence record used by this demo is marked `SYNTHETIC_DEMO_DATA` (`synthetic: true`). The temporary CLI input contains synthetic response records, public signing keys, signed grants, partner registry and endpoint configuration, verification contexts, and the DPoP confirmation-key thumbprint. Private key material is not serialized into that input or printed; JavaScript does not guarantee memory clearing. The temporary input is removed after execution. The demo is offline and does not modify portal data. See [demo instructions and limitations](apps/coordinator/demo/README.md).
 
+## Verification Snapshot
+
+The published repository snapshot was verified through a fresh-clone workflow and automated checks.
+
+| Verification | Result |
+|---|---:|
+| Fresh-clone installation (`npm ci --ignore-scripts`) | PASS |
+| Node.js automated tests (`npm test`) | 261 passed, 0 failed |
+| Chrome browser tests (`npm run test:browser`) | 6 passed, 0 failed |
+| JavaScript syntax checks | 189 files passed |
+| Runtime-copy parity | 40/40 files matched |
+| Git patch and whitespace checks (`git diff --check`) | PASS |
+| Required demo, component and license files | 13/13 present |
+| License and notice files | 8/8 present |
+| Credential-shaped secret scan | No matches found |
+
+**Verification snapshot:** `e6b4481098ed2aa3bb11dc26a704b7c4d6b27f36`
+
+These results describe repository and local test verification only. They do not establish complete public Stage 1 conformance, deployed runtime security, production interoperability, or real-world partner integration. See the Stage 1 evidence and security limitations below.
 ## Challenge evidence
 
 The challenge's Stage 1 is a conformance pass/fail gate. Stage 2 lists four equally weighted judging criteria; the matrix below maps current evidence to those criteria. It is an evidence map, not a score prediction.
