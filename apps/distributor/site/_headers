@@ -1,2 +1,14 @@
 /runtime/sandbox-worker.js
   Content-Security-Policy: default-src 'none'; script-src blob:; connect-src 'none'; worker-src 'none'
+
+/agent-manifest.json
+  Access-Control-Allow-Origin: *
+
+/distributor.network.json
+  Access-Control-Allow-Origin: *
+
+/links.json
+  Access-Control-Allow-Origin: *
+
+/retailer.network.json
+  Access-Control-Allow-Origin: *

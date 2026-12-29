@@ -5,6 +5,11 @@
     }
   ],
   "actions": {
-    "version": 1
+    "version": 1,
+    "module": "../evidence-actions.js",
+    "callerOrigins": [
+      "https://recallmesh-manufacturer.pages.dev",
+      "https://recallmesh-distributor.pages.dev"
+    ]
   }
 }

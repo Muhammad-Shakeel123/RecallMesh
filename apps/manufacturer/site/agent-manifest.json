@@ -23,13 +23,13 @@
                        "byok_router":  "https://api.otari.ai/api/v1"
                    },
     "allowed_peers":  [
-
+                          "https://recallmesh-distributor.pages.dev"
                       ],
     "peer_policy":  {
                         "deny_origins":  [
 
                                          ],
-                        "note":  "No cross-site delegation. Local read-only evidence tools only.",
+                        "note":  "Only the named Distributor network is allowed; the browser runtime still requires explicit user consent. No other peer origins are permitted.",
                         "mode":  "closed"
                     },
     "agent_mcp":  {

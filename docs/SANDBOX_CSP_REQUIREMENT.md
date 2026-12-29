@@ -2,7 +2,7 @@
 
 
 
-Status: LOCAL CONFIGURATION AND WORKER-LEVEL BROWSER EVIDENCE PRESENT - CSP HEADER OBSERVED 2026-12-28 - CURRENT DEPLOYMENT ENFORCEMENT UNVERIFIED
+Status: LOCAL CONFIGURATION PRESENT - LOCAL WORKER-LEVEL BROWSER EVIDENCE EXISTS - DEPLOYED ENFORCEMENT UNVERIFIED
 
 
 
@@ -56,9 +56,9 @@ coded tool as grounded.
 
 
 
-Local `_headers` configuration is present in each of the three partner site directories for `runtime/sandbox-worker.js`. Local worker-level browser evidence exists. A static HTTP check on 2026-12-28 observed the configured CSP header for all three deployed worker URLs. That check predates the 2026-12-29 deployment; the latest deployment's response headers and browser enforcement have not been verified. Header presence alone does not prove effective enforcement.
+Local `_headers` configuration is present in each of the three partner site directories for `runtime/sandbox-worker.js`. Local worker-level browser evidence exists. These facts do not prove that a hosting provider applies the headers or that the deployed response enforces them.
 
-To verify the current deployment:
+Before public release:
 
 
 
@@ -76,7 +76,7 @@ To verify the current deployment:
 
 
 
-The repository contains local static `_headers` rules for the three partner websites. The 2026-12-28 HTTP check showed these headers were served before the 2026-12-29 deployment. Confirm that the current deployment still serves the rules and that the browser enforces them as intended.
+The repository contains local static `_headers` rules for the three partner websites. Public hosting configuration and deployed response behavior remain unverified; confirm that the selected host interprets and serves these rules as intended.
 
 
 
@@ -100,8 +100,9 @@ hosting headers.
 
 - Deployed hosting-level CSP enforcement has not been verified.
 
-- Recording this requirement does not itself authorize a deployment or
-  external security test.
+- No live deployment or external security test is authorized by
+
+  recording this requirement.
 
 
 

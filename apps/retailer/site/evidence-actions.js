@@ -20,6 +20,11 @@ export async function registerActions(actions) {
     name: "search_recall_evidence",
     description: "Search this organization evidence records. Preserve source provenance and synthetic classifications.",
     effect: "read",
+    availability: "bridge",
+    callerOrigins: [
+      "https://recallmesh-manufacturer.pages.dev",
+      "https://recallmesh-distributor.pages.dev"
+    ],
     inputSchema: {
       type: "object",
       additionalProperties: false,
@@ -47,6 +52,11 @@ export async function registerActions(actions) {
     name: "get_recall_evidence",
     description: "Retrieve evidence records by optional record ID. Returns at most 50 records.",
     effect: "read",
+    availability: "bridge",
+    callerOrigins: [
+      "https://recallmesh-manufacturer.pages.dev",
+      "https://recallmesh-distributor.pages.dev"
+    ],
     inputSchema: {
       type: "object",
       additionalProperties: false,
